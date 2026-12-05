@@ -1,0 +1,75 @@
+/* Ambient motion. Every class here is disabled under prefers-reduced-motion. */
+
+@keyframes luces-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes luces-pulse {
+  0%,
+  100% {
+    opacity: 0.82;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.07);
+  }
+}
+
+@keyframes luces-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -12px, 0);
+  }
+}
+
+@keyframes luces-twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.orbit-spin {
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+  animation: luces-spin 72s linear infinite;
+}
+
+.orbit-spin-reverse {
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+  animation: luces-spin 46s linear infinite reverse;
+}
+
+.star-pulse {
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+  animation: luces-pulse 9s ease-in-out infinite;
+}
+
+.float-slow {
+  animation: luces-float 13s ease-in-out infinite;
+}
+
+.twinkle {
+  animation: luces-twinkle 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-spin,
+  .orbit-spin-reverse,
+  .star-pulse,
+  .float-slow,
+  .twinkle {
+    animation: none !important;
+  }
+}

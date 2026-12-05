@@ -1,0 +1,57 @@
+/*
+ * LUCES design tokens.
+ * These colors constitute the proposed LUCES digital identity. They are not
+ * official SHPE or Cabrillo College brand specifications.
+ */
+:root {
+  --luces-blue: #003B71;
+  --luces-orange: #F47721;
+  --luces-teal: #007F86;
+  --luces-midnight: #071C38;
+
+  --luces-electric: #2358A4;
+  --luces-sunrise: #FF9951;
+  --luces-gold: #FFAA52;
+  --luces-coral: #E45D36;
+  --luces-white: #F5F7FA;
+  --luces-slate: #142438;
+
+  /*
+   * Accessible orange shades for TEXT on light backgrounds.
+   * Vibrant Orange (#F47721) on Soft White is ~2.6:1 and fails WCAG.
+   *  --luces-orange-text  ≈ 3.9:1 on Soft White → large display text only
+   *  --luces-orange-ink   ≈ 5.1:1 on Soft White → body-size text
+   */
+  --luces-orange-text: #C95A14;
+  --luces-orange-ink: #B04A0A;
+
+  --gradient-spectrum: linear-gradient(
+    135deg,
+    #007F86 0%,
+    #2358A4 45%,
+    #E45D36 78%,
+    #FFAA52 100%
+  );
+
+  --gradient-midnight: linear-gradient(
+    135deg,
+    #071C38,
+    #003B71
+  );
+
+  --gradient-sunrise: linear-gradient(
+    135deg,
+    #E45D36,
+    #F47721,
+    #FFAA52
+  );
+
+  --gradient-coastal: linear-gradient(
+    135deg,
+    #003B71,
+    #007F86
+  );
+
+  --ease-luces: cubic-bezier(0.22, 1, 0.36, 1);
+  --wave-height: clamp(56px, 8vw, 140px);
+}
